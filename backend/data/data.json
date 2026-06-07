@@ -1,0 +1,89 @@
+{
+  "users": [
+    {
+      "created_at": "2026-06-07T05:45:27.803Z",
+      "updated_at": "2026-06-07T05:45:27.803Z",
+      "id": "5d2e3e07-4328-4797-9431-ff09aceb3fd9",
+      "username": "admin",
+      "password": "$2a$10$fK.R3V3IfjkHpna5QXBK/.t8N.brEUv/n87LGcG2Q8y5kkYcnnhAO",
+      "name": "系统管理员",
+      "email": "admin@charity.org",
+      "role": "admin"
+    },
+    {
+      "created_at": "2026-06-07T05:45:27.804Z",
+      "updated_at": "2026-06-07T05:45:27.804Z",
+      "id": "d18b9d66-70f7-4533-a75b-7d72f4736bdb",
+      "username": "manager1",
+      "password": "$2a$10$fK.R3V3IfjkHpna5QXBK/.t8N.brEUv/n87LGcG2Q8y5kkYcnnhAO",
+      "name": "张经理",
+      "email": "manager1@charity.org",
+      "role": "project_manager"
+    },
+    {
+      "created_at": "2026-06-07T05:45:27.806Z",
+      "updated_at": "2026-06-07T05:45:27.806Z",
+      "id": "fcdb8db0-d9ee-45a7-9f16-dfe394801751",
+      "username": "donor1",
+      "password": "$2a$10$fK.R3V3IfjkHpna5QXBK/.t8N.brEUv/n87LGcG2Q8y5kkYcnnhAO",
+      "name": "李先生",
+      "email": "donor1@example.com",
+      "role": "donor"
+    },
+    {
+      "created_at": "2026-06-07T05:45:27.806Z",
+      "updated_at": "2026-06-07T05:45:27.806Z",
+      "id": "421b9e2c-28e5-4a80-8738-64bdf695d406",
+      "username": "donor2",
+      "password": "$2a$10$fK.R3V3IfjkHpna5QXBK/.t8N.brEUv/n87LGcG2Q8y5kkYcnnhAO",
+      "name": "王女士",
+      "email": "donor2@example.com",
+      "role": "donor"
+    },
+    {
+      "created_at": "2026-06-07T05:45:27.807Z",
+      "updated_at": "2026-06-07T05:45:27.807Z",
+      "id": "ef33220c-7706-41d5-81be-51ca277cddc8",
+      "username": "beneficiary1",
+      "password": "$2a$10$fK.R3V3IfjkHpna5QXBK/.t8N.brEUv/n87LGcG2Q8y5kkYcnnhAO",
+      "name": "赵小明",
+      "email": "beneficiary1@example.com",
+      "role": "beneficiary"
+    },
+    {
+      "created_at": "2026-06-07T05:45:27.807Z",
+      "updated_at": "2026-06-07T05:45:27.807Z",
+      "id": "bb00345c-67c0-418b-be36-3ac944c8c598",
+      "username": "finance1",
+      "password": "$2a$10$fK.R3V3IfjkHpna5QXBK/.t8N.brEUv/n87LGcG2Q8y5kkYcnnhAO",
+      "name": "陈财务",
+      "email": "finance1@charity.org",
+      "role": "finance"
+    },
+    {
+      "created_at": "2026-06-07T05:45:27.808Z",
+      "updated_at": "2026-06-07T05:45:27.808Z",
+      "id": "8710f0ad-42de-4ab7-a545-c6e6b7a8efbc",
+      "username": "auditor1",
+      "password": "$2a$10$fK.R3V3IfjkHpna5QXBK/.t8N.brEUv/n87LGcG2Q8y5kkYcnnhAO",
+      "name": "刘审计",
+      "email": "auditor1@charity.org",
+      "role": "auditor"
+    }
+  ],
+  "projects": [],
+  "project_milestones": [],
+  "donations": [],
+  "fund_allocation_plans": [],
+  "beneficiaries": [],
+  "disbursements": [],
+  "disbursement_rules": [],
+  "project_photos": [],
+  "audits": [],
+  "audit_checklist_items": [],
+  "monthly_reports": [],
+  "notifications": [],
+  "fund_flow_records": [],
+  "historical_project_data": [],
+  "regional_needs": []
+}
